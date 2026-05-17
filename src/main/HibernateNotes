@@ -1,0 +1,44 @@
+Fetch Type
+Lazy and Eager loading
+LAZY LOADING
+In Lazy loading associated data loads only when we explicitly call
+getter or size method.
+
+example
+q2.getAnswers
+
+EAGER
+It is a design pattern in which data loadng occurs
+on the spot.
+
+example of eager loading
+class Question{
+List<Answer> answers;
+}
+
+
+
+HIBERNATE/ PERSISTANT LIFECYCLE STATES
+1) Transient state   => database no, session no, object hai aur object ke pass value hai
+
+2) Persistent state=> object saves in the form of table in row column ans onject associated with
+session object.
+
+3) Detached state => when you clears session object but its saves in database value
+
+  //if you call delete session values remove and database
+
+
+4)Removed state when your values remove from your database but it stays in the session that
+is called removed states.
+
+
+Object States Lifecycle
+
+
+
+
+
+
+
+

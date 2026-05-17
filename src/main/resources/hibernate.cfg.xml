@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE hibernate-configuration PUBLIC
+        "-//Hibernate/Hibernate Configuration DTD 3.0//EN"
+        "http://www.hibernate.org/dtd/hibernate-configuration-3.0.dtd">
+
+<hibernate-configuration>
+    <session-factory>
+        <!-- DB connection settings-->
+        <property name = "hibernate.connection.driver_class">org.postgresql.Driver</property>
+        <property name = "hibernate.connection.url">jdbc:postgresql://localhost:5432/shubhangiDB</property>
+        <property name = "hibernate.connection.username">postgres</property>
+        <property name = "hibernate.connection.password">Gaurav</property>
+        <!-- Correct PostgreSQL dialect -->
+        <property name = "hibernate.dialect">org.hibernate.dialect.PostgreSQLDialect</property>
+
+        <!-- Schema auto-update-->
+        <property name = "hibernate.hbm2ddl.auto">update</property>
+        <property name="hibernate.show_sql">true</property>
+        <property name="hibernate.format_sql">true</property>
+
+        <mapping class="org.example.Student"/>
+        <mapping class="org.example.Address"/>
+        <mapping class="HCore.Question"/>
+        <mapping class="HCore.Answer"/>
+        <mapping class="ManyToMany.Emp"/>
+        <mapping class="ManyToMany.Project"/>
+
+
+
+
+
+    </session-factory>
+</hibernate-configuration>
